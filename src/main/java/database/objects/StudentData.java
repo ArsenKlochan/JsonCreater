@@ -53,9 +53,9 @@ public class StudentData {
     private String excellenceEng = "";
 //    кількість годин по КР, КП, РГР по факультетах (індекс в масиві -1 є номером факультету)
 //    {Транспортного будівництва, Автомеханічний, Менеджменту логістики та туризму, ЦПКз, ЦЗДН, Транспортних та інформаційних технроргій, ЦМОд, ЦПКд ЦМОз, Економіка  та права}
-    private int [] kpHoursForFaculty ={45,45,30,45,30,15,45,45,45,30};
-    private int [] krHoursForFaculty ={30,30,30,30,30,15,30,30,30,30};
-    private int [] rgrHoursForFaculty ={30,30,30,30,30,15,30,30,30,30};
+    private int [] kpHoursForFaculty ={45,45,45,45,45,45,45,45,45,45};
+    private int [] krHoursForFaculty ={30,30,30,30,30,30,30,30,30,30};
+    private int [] rgrHoursForFaculty ={30,30,30,30,30,30,30,30,30,30};
 //  ІД-шки дисциплін, використовується для перевірки двохсеместрових дисциплін
     private LinkedList<String> marksID = new LinkedList<>();
 //  динамічні масиви для дисциплін, курсових робіт, курсових проектів, розрахунково-графічних робіт, практик
@@ -448,7 +448,7 @@ public class StudentData {
             }
             else {
                 isDuble=false;
-                marks.get(i-1).setMark((int)Math.ceil(mark*1.0/disciplineHours));
+                marks.get(i-1).setMark((int)Math.round(mark*1.0/disciplineHours));
                 marks.get(i-1).setHours(disciplineHours);
 //                System.out.println(marks.get(i-1).getDiscipline_ukr());
 //                System.out.println(disciplineHours);
@@ -461,7 +461,7 @@ public class StudentData {
         }
         // якщо остання дисципліна в списку була кількохсеместровою, то запише цю об'єднану дисципліну в матрицю дисциплін
         if(isDuble) {
-            marks.get(marks.size() - 1).setMark((int) Math.ceil(mark * 1.0 / disciplineHours));
+            marks.get(marks.size() - 1).setMark((int) Math.round(mark * 1.0 / disciplineHours));
             marks.get(marks.size() - 1).setHours(disciplineHours);
         }
 
