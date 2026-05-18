@@ -138,8 +138,9 @@ public class StudentData {
                 this.number_diploma = resultSet2.getString(2);
                 this.diploma_theme = resultSet2.getString(3);
                 this.diploma_theme_E = resultSet2.getString(4);
-                this.date_diploma_receiving = dateFormatString(resultSet2.getString(5));
-                this.date_receiving_supplement = dateFormatString(resultSet2.getString(5));
+                String date_receiving = dateFormatString(resultSet2.getString(5));
+                this.date_diploma_receiving = date_receiving.substring(0,2)+"/"+date_receiving.substring(3,5)+"/"+date_receiving.substring(6,10);
+                this.date_receiving_supplement = date_receiving.substring(0,2)+"/"+date_receiving.substring(3,5)+"/"+date_receiving.substring(6,10);
                 this.number_supplement_diploma = resultSet2.getString(6);
             }
 //            отримання оцінок з дисциплін за попередні роки навчання

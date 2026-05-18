@@ -27,9 +27,9 @@ public class Main{
             StudentChooseSystem studentChooseSystem = new StudentChooseSystem();
             studentChooseSystem.chooseStudent();
 //            chooseAll(studentChooseSystem);
-        // chooseForGroup(studentChooseSystem);
-         chooseForFaculty(studentChooseSystem);
-        // chooseForStupidGroup(studentChooseSystem);
+         chooseForGroup(studentChooseSystem);
+        //chooseForFaculty(studentChooseSystem);
+        //  chooseForStupidGroup(studentChooseSystem);
 
 
 //        Application.launch(args);
@@ -140,7 +140,23 @@ public class Main{
             System.out.println("Розпочався процес формування json-файлів. Зачекайте кілька митей");
             ArrayList<String> studentList = new ArrayList<>();
 
-            studentList.add("64628");
+            studentList.add("175492");
+            studentList.add("175493");
+            studentList.add("175494");
+            studentList.add("175497");
+            studentList.add("175498");
+            studentList.add("175500");
+            studentList.add("175508");
+            studentList.add("175495");
+            studentList.add("176333");
+            studentList.add("175502");
+            studentList.add("175503");
+            studentList.add("175499");
+            studentList.add("175509");
+            studentList.add("175504");
+            studentList.add("175505");
+            studentList.add("175510");
+            studentList.add("175506");
 
             LinkedList<StudentData> studentDataLinkedList = new LinkedList<>();
             for (String studentPass : studentList) {
