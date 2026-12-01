@@ -73,7 +73,7 @@ public class Mark {
 //     Визначення оцінки за національною шкалою
     private String getNational_grade(int mark){
         if (mark > 89){
-            return "Відмінно /Excellent";
+            return "Відмінно / Excellent";
         }
         else if(mark > 73){
             return "Добре / Good";

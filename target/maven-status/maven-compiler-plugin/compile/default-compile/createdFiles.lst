@@ -1,4 +1,13 @@
+training\getMarksFromModule.class
+database\StudentChooseSystem.class
+database\objects\Faculty.class
+database\JSONCreater.class
+training\JsonCreaterTest.class
+training\getPractiesAndAtestation.class
 Main.class
-database/objects/Mark.class
-database/objects/StudentData.class
-database/BaseConnector.class
+database\BaseConnector.class
+training\Person.class
+database\objects\StudentData.class
+javafx\Controllers\MainController.class
+database\objects\Group.class
+database\objects\Mark.class

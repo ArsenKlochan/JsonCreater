@@ -53,7 +53,7 @@ public class StudentData {
     private String excellenceEng = "";
 //    кількість годин по КР, КП, РГР по факультетах (індекс в масиві -1 є номером факультету)
 //    {Транспортного будівництва, Автомеханічний, Менеджменту логістики та туризму, ЦПКз, ЦЗДН, Транспортних та інформаційних технроргій, ЦМОд, ЦПКд ЦМОз, Економіка  та права}
-    private int [] kpHoursForFaculty ={45,45,45,45,45,45,45,45,45,45};
+    private int [] kpHoursForFaculty ={45,45,30,45,45,45,45,45,45,30};
     private int [] krHoursForFaculty ={30,30,30,30,30,30,30,30,30,30};
     private int [] rgrHoursForFaculty ={30,30,30,30,30,30,30,30,30,30};
 //  ІД-шки дисциплін, використовується для перевірки двохсеместрових дисциплін
@@ -121,10 +121,10 @@ public class StudentData {
                 this.name_dok_osv_en = getNameDocOsvEn(name_dok_osv);
                 this.prev_navch_zakl = resultSet1.getString(5) + ", Україна";
                 this.prev_navch_zakl_en = resultSet1.getString(6) + ", Ukraine";
-                this.surname_ukr = resultSet1.getString(7);
+                this.surname_ukr = resultSet1.getString(7).toUpperCase();
                 this.name_ukr = resultSet1.getString(8);
                 this.middlename_ukr = resultSet1.getString(9);
-                this.surname_eng = resultSet1.getString(10);
+                this.surname_eng = resultSet1.getString(10).toUpperCase();
                 this.name_eng = resultSet1.getString(11);
                 this.middlename_eng = resultSet1.getString(12);
                 facultyId = Integer.parseInt(resultSet1.getString(13));
@@ -500,12 +500,12 @@ public class StudentData {
         percent_twos = String.format("%.2f", percentTwos) + " %";
         percent_sum = String.format("%.2f", percentSum) + " %";
         if(two == 0 && three == 0 && percentFours<=25.0){
-            excellence= "З відзнакою";
-            excellenceEng = "With honours";
+            excellence= "Диплом з відзнакою";
+            excellenceEng = "Honours Diploma";
         }
         else {
             excellence= "Особливі досягнення та відзнаки відсутні";
-            excellenceEng = "Without special academic excellence and honours";
+            excellenceEng = "Without academic excellence and honours";
         }
     }
 
